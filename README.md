@@ -1,2 +1,16 @@
-# Vente-Express-V7
-Vente Express est une plateforme qui permet à tous les professionnels, prestataires et commerçants locaux de vendre en ligne facilement avec paiement mobile intégré (Wave, Orange Money), tout en offrant aux acheteurs une expérience simple, rapide et sécurisée.
+# Vente Express FINAL
+
+## Choix Startup
+👉 Solution retenue: WhatsApp API (Twilio-ready structure)
+
+## Installation
+npm install
+npm start
+
+## Déploiement
+Render (backend) + Netlify (frontend)
+
+## Upgrade futur
+- Twilio WhatsApp API
+- MongoDB
+- Paiement réel Orange/Wave
